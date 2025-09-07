@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Olá, eu sou Jhonata  
 
-<!--
-**Jhonatabz/Jhonatabz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação na **UFPA** (4º semestre)  
+💻 Interesse em: **Python, Desenvolvimento web, Engenharia de Software**   
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias que estou aprendendo:
+- Python 🐍
+- Desenvolvimento web 🌐
+- Engenharia de Software 🏗️
+
+---
+
+## 📊 Estatísticas do GitHub
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=Jhonatabz&show_icons=true&theme=radical)
+
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Jhonatabz&layout=compact&theme=radical)
+
+---
+
+## 🌍 Onde me encontrar
+- 📫 Email: jhonatabezerra028@gmail.com
+- 🔗 [LinkedIn](https://linkedin.com/in/jhonatafigueiredo)
